@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.agrotech_inspector"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
